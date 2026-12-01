@@ -27,5 +27,5 @@ A collection of custom Tampermonkey userscripts designed to enhance and streamli
 
 ## 📝 To-do list
 
-Check the [Issues]() section for features/enhancements, or add your own!
+Check the [Issues](https://github.com/Mugane/Tampermonkey/issues) section for features/enhancements, or add your own!
 
