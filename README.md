@@ -9,6 +9,7 @@ A collection of custom Tampermonkey userscripts designed to enhance and streamli
 | **ChatGPT Link Cleaner** | **[DEPRECATED - ChatGPT has removed the annoying link interceptor modal]** Replace ChatGPT citations with plain target=_blank links while preserving all surrounding content and Markdown structure. | [Install / Raw](https://raw.githubusercontent.com/Mugane/tampermonkey/main/scripts/chatgpt-link-cleaner.user.js) | — |
 | **ChatGPT Remove utm_source** | Remove the `utm_source=chatgpt` url parameter in ChatGPT citations and links (keep original urls). | [Install / Raw](https://raw.githubusercontent.com/Mugane/tampermonkey/main/scripts/chatgpt-remove-utm_source.user.js) | — |
 | **Portainer Template URL History** | Adds a persistent URL history dropdown to Portainer's Template URL field. | [Install / Raw](https://raw.githubusercontent.com/Mugane/tampermonkey/main/scripts/portainer-template-url-history.user.js) | [Preview](./screenshots/portainer-template-url-history.png) |
+| **Portainer Navigation Scrollup** | Resets scroll position after Portainer navigation so the new view starts at the top instead of retaining the previous view's scroll position. | [Install / Raw](https://raw.githubusercontent.com/Mugane/tampermonkey/main/scripts/portainer-navigation-scrollup.user.js) | [Issue](https://github.com/portainer/portainer/issues/13371) |
 
 *(Note: More scripts may be added to this repository over time. Feel free to check back or contribute!)*
 
