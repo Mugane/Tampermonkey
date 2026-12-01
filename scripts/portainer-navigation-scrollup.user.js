@@ -13,16 +13,12 @@
 
 (() => {
     'use strict';
-    const delays = [0, 60, 180, 400, 800, 1300];
     function resetScroll() {
         window.scrollTo(0, 0);
         if (document.scrollingElement) document.scrollingElement.scrollTop = 0;
         document.documentElement.scrollTop = 0;
         if (document.body) document.body.scrollTop = 0;
     }
-    function scheduleReset() {
-        delays.forEach(delay => setTimeout(resetScroll, delay));
-    }
-    window.addEventListener('hashchange', scheduleReset);
-    window.addEventListener('popstate', scheduleReset);
+    window.addEventListener('hashchange', resetScroll);
+    window.addEventListener('popstate', resetScroll);
 })();
